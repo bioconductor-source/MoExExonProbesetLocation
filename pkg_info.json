@@ -1,0 +1,8 @@
+{
+  "filename": "MoExExonProbesetLocation_1.15.0.tar.gz",
+  "maintainer": "Raffaele A. Calogero <raffaele.calogero@unito.it>",
+  "package": "MoExExonProbesetLocation",
+  "source_ver": "src/contrib/MoExExonProbesetLocation_1.15.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/MoExExonProbesetLocation_1.15.0.tar.gz",
+  "version": "1.15.0"
+}
